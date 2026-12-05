@@ -14,13 +14,15 @@ import os
 
 # Build paths inside the project like this: os.path.join(BASE_DIR, ...)
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from pathlib import Path
 
-# Quick-start development settings - unsuitable for production
-# See https://docs.djangoproject.com/en/2.0/howto/deployment/checklist/
-# SECURITY WARNING: keep the secret key used in production secret!
-# SECURITY WARNING: don't run with debug turned on in production!
-SECRET_KEY = '@!zw2l8til1(0eb_nk+1w!(n78gqm&u)s)_v7#k6iseia@g9q0'
-DEBUG = True
+_key_file = Path.home() / '.ob_secret_key'
+SECRET_KEY = os.environ.get('OB_SECRET_KEY') or (
+    _key_file.read_text().strip() if _key_file.exists() else None
+)
+if not SECRET_KEY:
+    raise RuntimeError('Set OB_SECRET_KEY or create ~/.ob_secret_key')
+DEBUG = False
 
 ALLOWED_HOSTS = ['gyatsoyt.pythonanywhere.com']
 
