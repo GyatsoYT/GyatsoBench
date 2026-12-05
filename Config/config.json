@@ -1,6 +1,7 @@
 {
-    "client_version"     : 49,
-    "client_repo_url"    : "https://github.com/AndyGrant/OpenBench",
+
+    "client_version"     : 55,
+    "client_repo_url"    : "https://github.com/GyatsoYT/GyatsoBench",
     "client_repo_ref"    : "master",
 
     "fastchess_min_version" : "1.8.1",
@@ -31,5 +32,7 @@
     "engines" : [
         "GyatsoChess",
         "Rodent-V"
-    ]
+    ],
+    "use_x_accel_redirect"  : false,
+    "x_accel_redirect_root" : "/x-accel-media/"
 }
