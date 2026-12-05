@@ -1,6 +1,6 @@
 {
     "private": false,
-    "nps": 3000000,
+    "nps": 2000000,
     "source": "https://github.com/CherryPick-Student-Projects/GyatsoChess",
     "build": {
         "path": "",
