@@ -1,5 +1,5 @@
 {
-    "client_version"     : 47,
+    "client_version"     : 49,
     "client_repo_url"    : "https://github.com/AndyGrant/OpenBench",
     "client_repo_ref"    : "master",
 
@@ -29,26 +29,7 @@
     ],
 
     "engines" : [
-        "4ku",
-        "Berserk",
-        "Bit-Genie",
-        "BlackMarlin",
-        "Demolito",
-        "Drofa",
-        "Equisetum",
-        "Ethereal",
-        "FabChess",
         "GyatsoChess",
-        "Halogen",
-        "Igel",
-        "Koivisto",
-        "Laser",
-        "RubiChess",
-        "Seer",
-        "Stash",
-        "Stockfish",
-        "Weiss",
-        "Winter",
-        "Zahak"
+        "Rodent-V"
     ]
 }
